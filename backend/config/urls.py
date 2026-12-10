@@ -24,4 +24,5 @@ urlpatterns = [
     path('api/auth/', include('accounts.urls')),
     path('api/departments/', DepartmentListCreateView.as_view(), name='department-list'),
     path('api/tickets/', include('tickets.urls')),
+    path('api/dashboard/', include('dashboard.urls')),
 ]
