@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'problems.apps.ProblemsConfig',
     'changes.apps.ChangesConfig',
     'knowledge.apps.KnowledgeConfig',
+    'notifications.apps.NotificationsConfig',
     'rest_framework',
     'django.contrib.admin',
     'django.contrib.auth',
