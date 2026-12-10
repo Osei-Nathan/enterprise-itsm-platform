@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'assets.apps.AssetsConfig',
     'incidents.apps.IncidentsConfig',
     'problems.apps.ProblemsConfig',
+    'changes.apps.ChangesConfig',
     'rest_framework',
     'django.contrib.admin',
     'django.contrib.auth',
