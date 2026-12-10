@@ -37,6 +37,7 @@ ALLOWED_HOSTS = []
 INSTALLED_APPS = [
     'accounts.apps.AccountsConfig',
     'tickets.apps.TicketsConfig',
+    'assets.apps.AssetsConfig',
     'rest_framework',
     'django.contrib.admin',
     'django.contrib.auth',
