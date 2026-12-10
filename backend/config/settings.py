@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'accounts.apps.AccountsConfig',
     'tickets.apps.TicketsConfig',
     'assets.apps.AssetsConfig',
+    'incidents.apps.IncidentsConfig',
     'rest_framework',
     'django.contrib.admin',
     'django.contrib.auth',
